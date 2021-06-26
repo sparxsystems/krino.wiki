@@ -5,3 +5,5 @@ Links to theories
 [https://www.uni-due.de/ELE/LinguisticGlossary.html](https://www.uni-due.de/ELE/LinguisticGlossary.html)
 
 [https://periodic-table-of-arguments.org/](https://periodic-table-of-arguments.org/)
+
+[https://englishsentences.com/](https://englishsentences.com/)
