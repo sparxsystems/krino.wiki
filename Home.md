@@ -1,11 +1,18 @@
 Links to theories
 
 Language
+
 [https://glossary.sil.org/term](https://glossary.sil.org/term)
+
 [https://www.uni-due.de/ELE/LinguisticGlossary.html](https://www.uni-due.de/ELE/LinguisticGlossary.html)
+
 [https://periodic-table-of-arguments.org/](https://periodic-table-of-arguments.org/)
+
 [https://englishsentences.com/](https://englishsentences.com/)
 
+
 Prolog
+
 [http://www.cse.unsw.edu.au/~billw/prologdict.html](http://www.cse.unsw.edu.au/~billw/prologdict.html)
+
 [https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/](https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/)
