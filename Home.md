@@ -16,3 +16,5 @@ Prolog
 [http://www.cse.unsw.edu.au/~billw/prologdict.html](http://www.cse.unsw.edu.au/~billw/prologdict.html)
 
 [https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/](https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/)
+
+[https://www.cpp.edu/~jrfisher/www/prolog_tutorial/contents.html](https://www.cpp.edu/~jrfisher/www/prolog_tutorial/contents.html)
