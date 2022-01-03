@@ -10,6 +10,8 @@ Language
 
 [https://englishsentences.com/](https://englishsentences.com/)
 
+[https://www.english-grammar-revolution.com/english-phrases.html](https://www.english-grammar-revolution.com/english-phrases.html)
+
 
 Prolog
 
