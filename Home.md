@@ -17,6 +17,9 @@ Prolog
 
 [http://www.cse.unsw.edu.au/~billw/prologdict.html](http://www.cse.unsw.edu.au/~billw/prologdict.html)
 
+Online parsing
+[https://explosion.ai/demos/displacy](https://explosion.ai/demos/displacy)
+
 [https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/](https://pbrown.me/blog/reflexive-symmetric-and-transitive-relations-prolog/)
 
 [https://www.cpp.edu/~jrfisher/www/prolog_tutorial/contents.html](https://www.cpp.edu/~jrfisher/www/prolog_tutorial/contents.html)
