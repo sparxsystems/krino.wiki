@@ -12,6 +12,8 @@ Language
 
 [https://www.english-grammar-revolution.com/english-phrases.html](https://www.english-grammar-revolution.com/english-phrases.html)
 
+[https://www.thefreedictionary.com/Syntax.htm](https://www.thefreedictionary.com/Syntax.htm)
+
 
 Prolog
 
