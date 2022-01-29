@@ -16,6 +16,10 @@ Language
 
 [https://englishwithashish.com/](https://englishwithashish.com/)
 
+Verb classification
+
+[https://en-academic.com/dic.nsf/enwiki/914558](https://en-academic.com/dic.nsf/enwiki/914558)
+
 
 Prolog
 
