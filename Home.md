@@ -16,6 +16,8 @@ Language
 
 [https://englishwithashish.com/](https://englishwithashish.com/)
 
+[http://www.flesl.net/Grammar/Grammar_Glossary/](http://www.flesl.net/Grammar/Grammar_Glossary/)
+
 Verb classification
 
 [https://en-academic.com/dic.nsf/enwiki/914558](https://en-academic.com/dic.nsf/enwiki/914558)
