@@ -22,6 +22,9 @@ Verb classification
 
 [https://en-academic.com/dic.nsf/enwiki/914558](https://en-academic.com/dic.nsf/enwiki/914558)
 
+Root Words Dictionary
+[https://www.learnthat.org/pages/view/roots.html](https://www.learnthat.org/pages/view/roots.html)
+
 
 Prolog
 
