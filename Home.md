@@ -39,7 +39,7 @@ Prolog
 
 [https://www.swi-prolog.org/pldoc/man?section=glossary](https://www.swi-prolog.org/pldoc/man?section=glossary)
 
-Prolog DCD parsing
+Prolog DCG parsing
 
 [https://info-ruc.github.io/nlp20/dcg.pdf](https://info-ruc.github.io/nlp20/dcg.pdf)
 
